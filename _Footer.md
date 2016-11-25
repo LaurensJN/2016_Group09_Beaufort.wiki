@@ -1,1 +1,1 @@
-This is a footer. You can see this everywhere
+Doe 's normaal
