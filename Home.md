@@ -1,2 +1,2 @@
-Welcome to the GEO1005 wiki!ho i jaaa nu typ ik 
+Hier komen de plaatjes van de flowchart en de diagrammen 
 
