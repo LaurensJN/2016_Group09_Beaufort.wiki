@@ -15,3 +15,4 @@ The following points are required of the SDSS:
 * The system takes as an input the reported incidents by civilians via the emergency centre and can also show pictures of the incident if it is reported by Twitter or another kind of social media. The pictures can be located via the location that is added to the tweet. 
 * The system shows the shortest route to the incident which the firefighter decides to tackle, taking into account the roads blocked by other incidents.
 * The system has an additional feature which gives the firefighters the possibility to call in for extra help if they don't have the right equipment or manpower to solve the incident.
+* The system gives the firefighter the possibility to report on incidents which they come across on their way. 
