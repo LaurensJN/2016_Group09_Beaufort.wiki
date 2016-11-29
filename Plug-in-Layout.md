@@ -1,1 +1,2 @@
-Ja man dit lijkt me echt een topwerk om te doen
+![](https://github.com/LaurensJN/GEO1005/blob/master/Images/mapview0.jpg)
+![](https://github.com/LaurensJN/GEO1005/blob/master/Images/mapview1.jpg)
