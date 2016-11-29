@@ -1,4 +1,4 @@
 # Beaufort
-    > test 1 
-    > test 2 \n
-    > test 3 \n
+[plugin](https://github.com/LaurensJN/Beaufort/wiki/Plug-in-Layout)  
+test 2  
+test 3  
