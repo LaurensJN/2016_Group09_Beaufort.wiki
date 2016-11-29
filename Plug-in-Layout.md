@@ -7,6 +7,6 @@ Selecting an incident gives a list with tools there are needed and other specifi
 
 ### Page 2
 
-It is the same map, but with two input options: 'incident solved' and 'need extra men'. Also: the list with incidents is replaced by the specifications of the incident
+It is the same map, but with two input options: 'incident solved' and 'need extra men'. Also: the list with incidents is replaced by the specifications of the incident.
 
 ![](https://github.com/LaurensJN/GEO1005/blob/master/Images/mapview1.jpg)
