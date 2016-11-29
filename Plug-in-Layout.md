@@ -9,4 +9,4 @@ Selecting an incident gives a list with tools there are needed and other specifi
 
 It is the same map, but with two input options: 'incident solved' and 'need extra men'. Also: the list with incidents is replaced by the specifications of the incident.
 
-![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/kaart2.jpg)
+![]https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/mapview1.jpg
