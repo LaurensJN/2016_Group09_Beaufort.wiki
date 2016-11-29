@@ -1,1 +1,1 @@
-Welcome to the first page of the SDSS plugin _"Beaufort"_.
+Welcome to the first page of the wiki for the SDSS plugin _"Beaufort"_. Look in the side bar to see the topics of your interest.
