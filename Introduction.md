@@ -1,0 +1,1 @@
+Beaufort is a QGIS plugin for the fire brigade, which helps firefighters make decisions after a storm with level of emergency GRIP2. It helps prioritising the incidents on what needs to be solved first. 
