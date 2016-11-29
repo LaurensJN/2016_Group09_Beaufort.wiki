@@ -1,0 +1,1 @@
+Welcome to the first page of the SDSS plugin _"Beaufort"_.
