@@ -1,1 +1,1 @@
-Project Beaufort
+[Project Beaufort](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki)
