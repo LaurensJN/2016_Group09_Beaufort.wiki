@@ -1,1 +1,3 @@
 * We won't take into account the 'Tree Register'. This is too much data for what it is worth. The dispatch can also ask people about the size of the tree. It is not necessary to have a whole database about this, because the exact location of the tree will probably not be known. 
+
+* The dispatch will also look at input via the twitter feed of the [Fire Brigade Rotterdam](https://twitter.com/112rijnmond). 
