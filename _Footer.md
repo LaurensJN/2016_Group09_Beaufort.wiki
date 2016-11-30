@@ -1,1 +1,1 @@
-[Project Beaufort](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki)
+[![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/schemas-01.png)](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki)
