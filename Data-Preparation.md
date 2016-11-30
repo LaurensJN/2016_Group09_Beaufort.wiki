@@ -11,5 +11,8 @@ Size of the road:
   
   
 **INPUT FROM DISPATCH (real time)**  
-* What tools
-* 
+* Layer with incidents:
+* * Attribute: Completely blocked/partly blocked
+* * Attribute: Size of tree
+* * Attribute: Which car is needed
+* * Attribute: Description
