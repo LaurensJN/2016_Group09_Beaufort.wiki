@@ -16,3 +16,5 @@ The following points are required of the SDSS:
 * The system shows the shortest route to the incident which the firefighter decides to tackle, taking into account the roads blocked by other incidents.
 * The system has an additional feature which gives the firefighters the possibility to call in for extra help if they don't have the right equipment or manpower to solve the incident.
 * The system gives the firefighter the possibility to report on incidents which they come across on their way. 
+
+[back to home](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki)
