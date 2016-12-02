@@ -1,0 +1,1 @@
+![Flowchart ](2016_Group09_Beaufort/Images/Flowchart nieuw.png)
