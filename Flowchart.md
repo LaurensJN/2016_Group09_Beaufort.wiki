@@ -1,1 +1,1 @@
-![Flowchart ](2016_Group09_Beaufort/Images/Flowchart nieuw.png)
+![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/Flowchart%20nieuw.png)![Flowchart ]
