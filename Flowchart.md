@@ -1,6 +1,6 @@
 Data sources 
 
-![Data sources ](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/schema%20data.png)![]
+![Data sources ](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/schema%20data.png)
 
 Flowchart
 
