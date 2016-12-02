@@ -5,4 +5,4 @@ Data sources
 Flowchart
 
 
-(https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/Flowchart%20nieuw.png)![Flowchart ]
+![(https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/Flowchart%20nieuw.png)]
