@@ -1,5 +1,7 @@
 Open Scenario  
-self.openScenarioButton.clicked.connect(self.openScenario) _manual input: city_  
+self.openScenarioButton.clicked.connect(self.openScenario) 
+***
+_manual input: city_  
 
 Select car  
 self.selectLayerCombo.activated.connect(self.setSelectedLayer) _automatic input  
