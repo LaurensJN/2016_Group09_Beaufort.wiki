@@ -1,13 +1,11 @@
 # Use Case
 After a severe storm, chaos has broken out throughout Rotterdam. There is a lot of damage on houses, cars and trees. The emergency response services, such as the fire brigade, police and ambulances, need to have a clear path through the city to help citizens as fast as possible. The SDSS _"Beaufort"_ assists in tackling this problem. In what order and how to solve the incidents which are blocking roads?
 
-Jean-Paul Jansen is a firefighter in the region of Rotterdam. A few hours ago there has been a huge storm in Rotterdam. Lots of incidents have been reported to the dispatch about fallen trees and other objects that block roads. The dispatch has sent out instructions to all the vehicles on where they have to help. They don't use a good prioritising system for this, so it can occur that minor incidents are solved before major ones, or that a firetruck has to go to the other side of a city to solve a major incident, because closer trucks are already occupied. 
+Jean-Paul Jansen is a firefighter in the region of Rotterdam. A few hours ago there has been a huge storm in Rotterdam. Lots of incidents have been reported to the dispatch about fallen trees and other objects that block roads. The dispatch has sent out instructions to all the vehicles on where they have to go. It is unclear what kind of prioritising system they use for this, so it can occur that minor incidents are solved before major ones, or that a firetruck has to go to the other side of a city to solve a major incident, because closer trucks are already occupied. 
 
 The vehicle of Jean-Paul has gotten instructions on where to go to, and what tools to take, but on their way to the incident, their vehicle comes upon a blocked road, which has to be cleared in order to pass. In retrorespect it appears that the dispatch already had a report of this roadblock, but the navigation system did not known this beforehand. This irritates Jean-Paul, because it cost a lot extra time to reach the more important incident. 
 
-- how does the dispatch decide what is important? - 
-
-Jean-Paul thought that it would be really great if there would be a system, which shows all the incidents and roadblocks in Rotterdam and calculates the incident with the highest priority for a certain vehicle, so that there would be less delay for the citizens and all the incidents could be solved in a 
+It is also unclear how the dispatch decides which incidents are more important to solve. Jean-Paul thinks there should be a systematic approach to this, maybe a system that shows all the incidents and roadblocks in Rotterdam and calculates the incident with the highest priority for a certain vehicle, so that there would be less delay for the citizens and all the incidents could be solved in a more efficient way. 
 
 There are several questions:
 
