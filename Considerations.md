@@ -3,3 +3,8 @@
 * The dispatch will also look at input via the twitter feed of the [Fire Brigade Rotterdam](https://twitter.com/112rijnmond). If people send photo's of fallen trees, they will have more information about the incident and what kind of equipment is needed to solve it.  
 
 * The option to save a scenario is not taken into account in the SDSS. For crisis management the tool must be as simple as possible, to save time and make it clear for the user (the fireman), who doesn't have a lot of time to look at all the options. The fireman only wants to see where he must go. 
+
+* We decided to give the roads within a circle of 200 m of the important buildings more weight. First we wanted to make a 200 m per road, but it does not really matter, mostly because we also make a difference in the size of the roads. 
+
+* the firefighters can select their city and then the car they are in. Then the first incident where they have to go is shown. 
+
