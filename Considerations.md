@@ -8,3 +8,5 @@
 
 * the firefighters can select their city and then the car they are in. Then the first incident where they have to go is shown. 
 
+* In the output we want the cars shown on their real time location. However with this version we will not show this, due to the fact that we cannot make people drive around now. 
+
