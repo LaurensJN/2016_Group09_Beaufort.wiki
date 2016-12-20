@@ -1,8 +1,17 @@
 # Use Case
-After a severe storm, chaos has broken out throughout Rotterdam. There is a lot of damage on houses, cars and traffic lights. The emergency response services, such as the fire brigade, police and ambulances, need to have a clear path through the city, to help citizens as fast as possible. The SDSS we are developing tackles this problem. In what order and how to solve the incidents which are blocking roads?
+After a severe storm, chaos has broken out throughout Rotterdam. There is a lot of damage on houses, cars and trees. The emergency response services, such as the fire brigade, police and ambulances, need to have a clear path through the city to help citizens as fast as possible. The SDSS _"Beaufort"_ assists in tackling this problem. In what order and how to solve the incidents which are blocking roads?
 
-Jean-Paul Jansen is a firefighter in the region of Rotterdam. During a situation like this storm, he can't see the forest for the trees. The dispatch sends out multiple reports of locations where help is needed, but the firefighters don't know where to start. While driving to a reported incident, they repeatedly come across blocked roads, which they have to clear or otherwise drive a much longer way. This makes the travel time to the worst incidents much longer. There are several questions:
+Jean-Paul Jansen is a firefighter in the region of Rotterdam. A few hours ago there has been a huge storm in Rotterdam. Lots of incidents have been reported to the dispatch about fallen trees and other objects that block roads. The dispatch has sent out instructions to all the vehicles on where they have to help. They don't use a good prioritising system for this, so it can occur that minor incidents are solved before major ones, or that a firetruck has to go to the other side of a city to solve a major incident, because closer trucks are already occupied. 
 
+The vehicle of Jean-Paul has gotten instructions on where to go to, and what tools to take, but on their way to the incident, their vehicle comes upon a blocked road, which has to be cleared in order to pass. In retrorespect it appears that the dispatch already had a report of this roadblock, but the navigation system did not known this beforehand. This irritates Jean-Paul, because it cost a lot extra time to reach the more important incident. 
+
+- how does the dispatch decide what is important? - 
+
+Jean-Paul thought that it would be really great if there would be a system, which shows all the incidents and roadblocks in Rotterdam and calculates the incident with the highest priority for a certain vehicle, so that there would be less delay for the citizens and all the incidents could be solved in a 
+
+There are several questions:
+
+, he can't see the forest for the trees. 
 * What incidents have the most priority to be solved?
 * What is the shortest path to this incident, without having to travel on blocked roads?
 * How can different fire brigade stations work together to solve the problems in the city as soon as possible?
