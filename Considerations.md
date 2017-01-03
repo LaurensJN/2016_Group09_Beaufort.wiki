@@ -12,17 +12,17 @@
 
 * The calculation of importance of a roadblock is now calculated by an arbitrary formula consisting of the importance of roads (also based on the nearness of important buildings) and the distance from a truck to a roadblock. This formula could be improved, in order to reach the best solution. 
 
-Importance road based on building:
+**Importance road based on building:**  
 100 if road in buffer of an important building
 0 if not. 
 
-Importance road based on road type&building:  
+**Importance road based on road type&building:**  
 case when  "wegbehsrt" is 'G' then  "impor_buil"+ 50  
 when "wegbehsrt" is 'V' then "impor_buil"+ 150  
 when "wegbehsrt" is 'R' then "impor_buil"+ 250  
 end
 
-Importance roadblock based on distance to firetruck:  
+**Importance roadblock based on distance to firetruck:**  
 Importance = 500-(dist/maxdist)*500  
 where dist = distance from truck to incident x  
 and maxdist = distance from truck to furthest incident at that moment
