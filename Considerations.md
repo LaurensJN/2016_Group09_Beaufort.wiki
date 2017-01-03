@@ -16,14 +16,10 @@ Importance road based on building:
 100 if road in buffer of an important building
 0 if not. 
 
-Importance road based on road type&building:
-
-case when  "wegbehsrt" is 'G' then  "impor_buil"+ 50
-
-when "wegbehsrt" is 'V' then "impor_buil"+ 150
-
-when "wegbehsrt" is 'R' then "impor_buil"+ 250
-
+Importance road based on road type&building:  
+case when  "wegbehsrt" is 'G' then  "impor_buil"+ 50  
+when "wegbehsrt" is 'V' then "impor_buil"+ 150  
+when "wegbehsrt" is 'R' then "impor_buil"+ 250  
 end
 
 Importance roadblock based on distance to firetruck:  
