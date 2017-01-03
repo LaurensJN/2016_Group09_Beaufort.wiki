@@ -26,8 +26,8 @@ when "wegbehsrt" is 'R' then "impor_buil"+ 250
 
 end
 
-Importance roadblock based on distance to firetruck:
-Importance = 500-(dist/maxdist)*500
-where dist = distance from truck to incident x
+Importance roadblock based on distance to firetruck: 
+Importance = 500-(dist/maxdist)*500  
+where dist = distance from truck to incident x  
 and maxdist = distance from truck to furthest incident at that moment
 
