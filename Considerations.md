@@ -12,12 +12,11 @@
 
 Importance road:
 
-case when  "wegbehsrt" is 'G' then  "impor_buil"+ 100
+case when  "wegbehsrt" is 'G' then  "impor_buil"+ 50
 
-when "wegbehsrt" is 'V' then "impor_buil"+ 200
+when "wegbehsrt" is 'V' then "impor_buil"+ 150
 
-when "wegbehsrt" is 'R' then "impor_buil"+ 300
-
+when "wegbehsrt" is 'R' then "impor_buil"+ 250
 
 end
 
