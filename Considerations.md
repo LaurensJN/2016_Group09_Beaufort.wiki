@@ -11,6 +11,7 @@
 * In the output we want the cars shown on their real time location. However with this version we will not show this, due to the fact that we cannot make people drive around now. 
 
 Importance road:
+
 case when  "wegbehsrt" is 'G' then  "impor_buil"+ 100
 
 when "wegbehsrt" is 'V' then "impor_buil"+ 200
