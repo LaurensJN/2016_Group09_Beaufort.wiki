@@ -4,6 +4,8 @@ DONE
 - Update UI File
 - Automatically open 'Rotterdam' with 'open scenario'
 
+DOING
+
 TODO
 - After clicking 'start' go to next screen
 - Deselect roadblocks after route is chosen
