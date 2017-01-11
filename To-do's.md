@@ -5,11 +5,13 @@ DONE
 - Automatically open 'Rotterdam' with 'open scenario'
 
 DOING
+- Arrived (change firetruck coordinates to coordinates of roadblock, delete goal-layer, change roadblock to 4 (busy))
+- kleurv en symbool aanpassing
 
 TODO
 - After clicking 'start' go to next screen
 - Deselect roadblocks after route is chosen
-- Arrived (change firetruck coordinates to coordinates of roadblock, delete goal-layer, change roadblock to 4 (busy))
+
 - Solved/busy roadblocks are not taken into account in the calculation
 - Incident solved (Go to begin screen, change roadblock to 'solved')
 - Blocking street cannot be crossed (solved roadblocks CAN be crossed)
