@@ -4,10 +4,11 @@ DONE
 - Update UI File
 - Automatically open 'Rotterdam' with 'open scenario'
 - After clicking 'start' go to next screen, clicking 'solved' go to previous screen'
+- kleurv en symbool aanpassing
+
 
 DOING
 - Arrived (change firetruck coordinates to coordinates of roadblock, delete goal-layer, change roadblock to 4 (busy))
-- kleurv en symbool aanpassing
 - incident solved changes goal incident to 'solved'
 
 TODO
