@@ -18,3 +18,4 @@ TODO
 - Blocking street cannot be crossed (solved roadblocks CAN be crossed)
 - Quit (button on begin screen; stop the plugin)
 - give meaining to list of importances after a roadblock is chosen. WHY are you going there?
+- update the wiki with a manual
