@@ -1,6 +1,7 @@
 # Beaufort
-[1. Introduction](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Introduction)  
-[2. Use Case](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Use-Case-and-User-Requirements#use-case)  
-[3. User Requirements](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Use-Case-and-User-Requirements#user-requirements)  
-[4. Layout](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Plug-in-Layout)  
-[5. Data Preparation](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Data-Preparation)
+[1. Introduction](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Introduction) 
+[2. Quick start guide ( 
+[3. Use Case](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Use-Case-and-User-Requirements#use-case)  
+[4. User Requirements](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Use-Case-and-User-Requirements#user-requirements)  
+[5. Layout](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Plug-in-Layout)  
+[6. Data Preparation](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Data-Preparation)
