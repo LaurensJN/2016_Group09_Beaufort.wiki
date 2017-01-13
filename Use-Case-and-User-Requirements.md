@@ -23,4 +23,7 @@ The following points are required of the SDSS:
 * The system has an additional feature which gives the firefighters the possibility to call in for extra help if they don't have the right equipment or manpower to solve the incident.
 * The system gives the firefighter the possibility to report on incidents which they come across on their way. 
 
+#Flowchart  
+![flowchart ](2016_Group09_Beaufort/Images/Flowchart 2 .png)
+
 [back to home](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki)
