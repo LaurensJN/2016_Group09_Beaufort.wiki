@@ -1,5 +1,5 @@
 ####INPUT BEFOREHAND
-* Map of Rotterdam
+* Map of Rotterdam grey 
 * Layer hospitals + buffer
 * Layer firebrigades + buffer
 * Layer police stations + buffer
@@ -8,22 +8,20 @@
   
 ####OUTPUT BEFOREHAND
 * Map of Rotterdam
-* Roads
+* Route to obstacle from selected firetruck
     + Attribute: Importance (added values)  
 
 ####INPUT FROM DISPATCH (real time) (= OUTPUT FOR APP)  
 * Layer with incidents:
     + Attribute: Location
     + Attribute: Completely blocked/partly blocked
-    + Attribute: Size of tree
-    + Attribute: Which car is needed
-    + Attribute: Tools
     + Attribute: Notes  
 
 ####GENERATED INPUT (real time) (= OUTPUT FOR APP)
 * Layer with cars
-    + Attribute: Own/other car
-    + Attribute: Kind of car
+    + Attribute: Team in car
 
 * Layer distances
     + Attribute: All distances cars to incidents
+
+
