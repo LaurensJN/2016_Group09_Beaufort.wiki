@@ -24,7 +24,6 @@ The following points are required of the SDSS:
 * The system gives the firefighter the possibility to report on incidents which they come across on their way. 
 
 #Flowchart  
-
-![](2016_Group09_Beaufort/Images/Flowchart 2 .png)
+![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/Flowchart%202%20.png)
 
 [back to home](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki)
