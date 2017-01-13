@@ -13,8 +13,7 @@ There are several questions:
 * What incidents have the most priority to be solved?
 * What is the shortest path to this incident, without having to travel on blocked roads?
 * How can different fire brigade stations work together to solve the problems in the city as soon as possible?
-* What does the incident look like? Which equipment should a firefighter take to solve the indicent?
-
+* What does the incident look like? 
 
 # User Requirements
 The following points are required of the SDSS:
