@@ -25,16 +25,15 @@
     + Attribute: All distances cars to incidents
 
 
-# Input in images:**
-
-**roads divided by type: 
+# Input in images:  
+**roads divided by type:**  
 - Ringroad (250)
 - Distribution road(150)
 - General Road (50)
 
 ![types of roads ](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/road%20importance.PNG)
 
-**roads close to important buildings**
+**roads close to important buildings**  
 the roads with a radius of 200 meter around an important building (Ambulance entrances, firestations, policebase) will get an extra importance amount.   
  
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/import%20building.PNG)
