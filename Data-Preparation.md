@@ -27,9 +27,9 @@
 
 # Input in images:  
 **roads divided by type:**  
-- Ringroad (250)
-- Distribution road(150)
-- General Road (50)
+- Ringroad (red, importance + 250)
+- Distribution road(yellow, importance + 150)
+- General Road (green, importance + 50)
 
 ![types of roads ](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/road%20importance.PNG)
 
