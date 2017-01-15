@@ -1,6 +1,6 @@
 In this chapter a step-by-step guide is provided about how to use the plugin.
 
-**# Step 1**  
+# Step 1  
 Activate the plugin  
 ![Icon ](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/SpatialDecision/icons/icon.png)  
 
