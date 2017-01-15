@@ -10,12 +10,12 @@ DONE
 - Deselect roadblocks after route is chosen
 - Solved/busy roadblocks are not taken into account in the calculation
 - List of importances (are already in the attributes of goal-layer - why someone has to go somewhere)
+- Quit (button on begin screen; stop the plugin) 
+- give meaining to list of importances after a roadblock is chosen. WHY are you going there? 
 
 DOING
 
 TODO
 
 - Blocking street cannot be crossed (solved roadblocks CAN be crossed)
-- Quit (button on begin screen; stop the plugin)
-- give meaining to list of importances after a roadblock is chosen. WHY are you going there?
 - update the wiki with a manual
