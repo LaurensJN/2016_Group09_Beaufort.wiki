@@ -1,27 +1,27 @@
 In this chapter a step-by-step guide is provided about how to use the plugin.
 
-# Step 1  
+## Step 1  
 Activate the plugin  
 ![Icon ](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/SpatialDecision/icons/icon.png)  
 
-**#step 2**  
+##Step 2  
 Select your truck in the dropdown menu. Then hit _start calculating route_  
  ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/which%20truck%20are%20you%20in.PNG)  
 
-**#step 3**  
+##Step 3  
 The plugin will now take into account all the obstacles and all the importances listed in [Introduction] (https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/introduction). The calculation will result in one selected route towards the most important blockage for your current location. In the screen you can see some more details about the obstruction.  
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/start%20driving.PNG)  
   
-**#step 4**  
+##Step 4  
 Press _Start driving_ and use the selected route. 
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/start%20driving%201.PNG)  
 
-**#step 5**  
+##step 5  
 In practice you will drive to the location of the blockage and you and your fire fighter team will solve the blockage. Click _Problem solved_ if the blockage has been removed. Do you not manage to solve it on your own, press _Need more Help_ to make sure the incident gets listed on top in the priorities of the other teams. 
 
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/solved%20current%20incident.PNG)   
 
-**#step 6**  
+##step 6  
 Once you have solved your incident you can either select a new incident, change your truck or quit and go home. 
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/solved%20current%20incident%201.PNG)  
 
