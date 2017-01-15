@@ -6,7 +6,7 @@
 
 * We decided to give the roads within a circle of 200 m of the important buildings more weight. First we wanted to make a 200 m per road, but it does not really matter, mostly because we also make a difference in the size of the roads. 
 
-* the firefighters can select their city and then the car they are in. Then the first incident where they have to go is shown. 
+* the firefighters can select the car they are in. Then the first incident where they have to go is calculated after pressing a button. 
 
 * In the output we want the cars shown on their real time location. However with this version we will not show this, due to the fact that we cannot make people drive around now. 
 
