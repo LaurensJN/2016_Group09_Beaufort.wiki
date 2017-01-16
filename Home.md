@@ -1,7 +1,8 @@
 Welcome to the first page of the wiki for the SDSS plugin _"Beaufort"_.   
 Choose a page to learn more about the topic of your interest:  
 [1. Introduction](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Introduction)  
-[2. Use Case](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Use-Case-and-User-Requirements#use-case)  
-[3. User Requirements](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Use-Case-and-User-Requirements#user-requirements)  
-[4. Layout](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Plug-in-Layout)  
-[5. Data Preparation](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Data-Preparation)
+[2. Quick start guide](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Quick-start-guide)  
+[3. Use Case and Flowchart](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Use-Case-and-User-Requirements#use-case)  
+[4. User Requirements](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Use-Case-and-User-Requirements#user-requirements)  
+[5. Layout](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Plug-in-Layout)  
+[6. Data Preparation](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Data-Preparation)
