@@ -25,4 +25,6 @@ In practice you will drive to the location of the blockage and you and your fire
 Once you have solved your incident you can either select a new incident, change your truck or quit and go home. 
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/solved%20current%20incident%201.PNG)  
 
-
+##Step 7
+It is also possible to get a report of all incidents and their time information. In this way we can see and compare and log different storm events with each other.   
+![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/table.PNG)
