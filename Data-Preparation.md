@@ -1,4 +1,5 @@
 The beaufort plugin uses different data sets as input for defining the importance of each obstruction. Within the city of Rotterdam we have some data layers that are fixed, being the layer of important buildings and the distinction of roads.
+##Input
 
 ####Fixed layers
 * Map of Rotterdam grey 
@@ -16,9 +17,10 @@ Besides layers that are fixed and set for each city, we have data that is provid
     + Attribute: Completely blocked/partly blocked (+50/+0 Importance)
     + Attribute: Notes (is it a tree, street ligth, something else) 
 
+## Importance
 To define the importance of each obstruction we sum up all the values of all aspects taken into account. The various values are mentioned as numbers. ([Flowchart](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Use-Case-and-User-Requirements#flowchart))
 
-Once all that information is taken into acount to make the importance list (see _importance_), the real time location of each car is needed.
+Once all that information is taken into acount to make the importance list , the real time location of each car is needed.
 ####Generated input (real time) (= OUTPUT FOR PLUGIN)
 * Layer with cars
     + Attribute: Team in car
