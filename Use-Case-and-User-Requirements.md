@@ -8,20 +8,17 @@ The vehicle of Jean-Paul has gotten instructions on where to go to, and what too
 It is also unclear how the dispatch decides which incidents are more important to solve. Jean-Paul thinks there should be a systematic approach to this, maybe a system that shows all the incidents and roadblocks in Rotterdam and calculates the incident with the highest priority for a certain vehicle, so that there would be less delay for the citizens and all the incidents could be solved in a more efficient way. 
 
 There are several questions:
-
-, he can't see the forest for the trees. 
-* What incidents have the most priority to be solved?
+* Which blockage has the most priority to be solved for a certain firefighter?
 * What is the shortest path to this incident, without having to travel on blocked roads?
 * How can different fire brigade stations work together to solve the problems in the city as soon as possible?
-* What does the incident look like? 
 
 # User Requirements
 The following points are required of the SDSS:
-* The system can prioritise different incidents, based on the location of the incident (is it blocking a main road or a road which is majorly important for access to a hospital? Is it fully blocking the road, or partially?). 
-* The system takes as an input the reported incidents by civilians via the emergency centre and can also show pictures of the incident if it is reported by Twitter or another kind of social media. The pictures can be located via the location that is added to the tweet. 
-* The system shows the shortest route to the incident which the firefighter decides to tackle, taking into account the roads blocked by other incidents.
+* The system can prioritise different blockages, based on the location of the incident (is it blocking a main road or a road which is majorly important for access to a hospital? Is it fully blocking the road, or partially?). 
+* The system takes as an input the reported blockages by civilians via the emergency centre. The dispatch uses the SDSS to mark the accidents and label them on specifications such as if the road is fully or partially blocked, and what kind of object blocks the road.  
+* The system shows the shortest route to the blockage which the firefighter has to tackle, taking into account the roads blocked by other incidents.
 * The system has an additional feature which gives the firefighters the possibility to call in for extra help if they don't have the right equipment or manpower to solve the incident.
-* The system gives the firefighter the possibility to report on incidents which they come across on their way. 
+* The system can produce a report of who has solved which incident, with a starting time of when the incident was reported and an ending time of when the firefighter solved it. 
 
 #Flowchart  
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/Flowchart%202%20.png)
