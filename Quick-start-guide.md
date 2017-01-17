@@ -17,7 +17,7 @@ Press _Start Driving_ and use the selected route.
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/start%20driving%201.PNG)  
 
 ##Step 5  
-In practice you will drive to the location of the blockage and you and your fire fighter team will solve the blockage. Click _Problem solved_ if the blockage has been removed. Do you not manage to solve it on your own, press _Need more Help_ to make sure the incident gets listed on top in the priorities of the other teams. 
+In practice you will drive to the location of the blockage and you and your fire fighter team will solve the blockage. Click _Solved Current Incident_ if the blockage has been removed. If you do not manage to solve it on your own, press _Need More Help_ to make sure the incident gets listed on top in the priorities of the other teams. 
 
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/solved%20current%20incident.PNG)   
 
