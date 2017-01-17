@@ -19,6 +19,8 @@ The following points are required of the SDSS:
 * The system shows the shortest route to the blockage which the firefighter has to tackle, taking into account the roads blocked by other incidents.
 * The system has an additional feature which gives the firefighters the possibility to call in for extra help if they don't have the right equipment or manpower to solve the incident.
 * The system can produce a report of who has solved which incident, with a starting time of when the incident was reported and an ending time of when the firefighter solved it. 
+* The SDSS should be minimalistic, fast and easy to use. The firefighter should have to click as few buttons as possible to get what he needs to know, without having to read a lot of text or set a lot of options. 
+* The SDSS should be clear in how it determines where a firefighter should go, so that they know why they are going somewhere. This helps in the user experience and clarity of the system. There should be a feedback possibility where they can get insight into the importance rating system. 
 
 #Flowchart  
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/Flowchart%202%20.png)
