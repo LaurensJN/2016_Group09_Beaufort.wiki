@@ -13,7 +13,7 @@ The plugin will now take into account all the obstacles and all the importances 
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/importance.PNG)  
   
 ##Step 4  
-Press _Start Driving_ and use the selected route. 
+Press _Start Driving_ and use the selected route.  
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/driveline.PNG)  
 
 ##Step 5  
