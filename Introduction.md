@@ -1,4 +1,4 @@
-**Welcome at Beaufort! ** 
+**Welcome at Beaufort!**   
 Beaufort is a QGIS plugin for the fire brigade of Rotterdam, which helps firefighters make decisions after a storm with level of emergency GRIP2. It helps prioritising the incidents on what needs to be solved first. In the case of a severe storm, multiple fire brigade troups will be on the roads. The plugin takes the following aspects into account:
 * How important is the road that is blocked?
 * Is the road located near an ambulance entrance of a hospital, fire brigade station or police station?
