@@ -1,45 +1,38 @@
-####INPUT BEFOREHAND
+The beaufort plugin uses different data sets as input for defining the importance of each obstruction. Within the city of Rotterdam we have some data layers that are fixed, being the layer of important buildings and the distinction of roads.
+
+####Fixed layers
 * Map of Rotterdam grey 
 * Layer hospitals + buffer
 * Layer firebrigades + buffer
 * Layer police stations + buffer
 * Roads
-    + Attribute: Importance  
+    + Attribute: Importance (Small, medium, large)  
   
-####OUTPUT BEFOREHAND
-* Map of Rotterdam
-* Route to obstacle from selected firetruck
-    + Attribute: Importance (added values)  
+Besides layers that are fixed and set for each city, we have data that is provided by the dispatch. Citizens can make a call or write on social media to the dispatch to pass on a certain obstruction. Extra information will be added as an attribute. 
 
 ####INPUT FROM DISPATCH (real time) (= OUTPUT FOR APP)  
 * Layer with roadblocks:
     + Attribute: Location
     + Attribute: Completely blocked/partly blocked (+50/+0 Importance)
-    + Attribute: Notes  
+    + Attribute: Notes (is it a tree, street ligth, something else) 
 
-####GENERATED INPUT (real time) (= OUTPUT FOR APP)
+To define the importance of each obstruction we sum up all the values of all aspects taken into account. The various values are mentioned as numbers. ([Flowchart](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Use-Case-and-User-Requirements#flowchart))
+
+Once all that information is taken into acount to make the importance list (see _importance_), the real time location of each car is needed.
+####GENERATED INPUT (real time) (= OUTPUT FOR PLUGIN)
 * Layer with cars
     + Attribute: Team in car
 
 * Layer distances
     + Attribute: All distances cars to incidents
 
+The fixed layer information we have defined as the following: 
 **Importance road based on building:**  
-100 if road in buffer of an important building
-0 if not. 
+100 if road in a 200 meter buffer of an important building (Ambulance entrances, firestations, policebase)
+0 if not.  
+![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/import%20building.PNG)
 
 **Importance road based on road type&building:**  
-case when  "wegbehsrt" is 'G' then  "impor_buil"+ 50  
-when "wegbehsrt" is 'V' then "impor_buil"+ 150  
-when "wegbehsrt" is 'R' then "impor_buil"+ 250  
-end
-
-**Importance roadblock based on distance to firetruck:**  
-Importance = 500-(dist/maxdist)*500  
-where dist = distance from truck to incident x  
-and maxdist = distance from truck to furthest incident at that moment  
-
-# Input in images:  
 **roads divided by type:**  
 - Ringroad (red, importance + 250)
 - Distribution road(yellow, importance + 150)
@@ -47,7 +40,9 @@ and maxdist = distance from truck to furthest incident at that moment
 
 ![types of roads ](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/road%20importance.PNG)
 
-**roads close to important buildings**  
-the roads with a radius of 200 meter around an important building (Ambulance entrances, firestations, policebase) will get an extra importance amount (+ 100) .   
- 
-![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/import%20building.PNG)
+**Importance distance**
+
+Importance roadblock based on distance to firetruck:  
+Importance = 500-(dist/maxdist)*500  
+where dist = distance from truck to incident x  
+and maxdist = distance from truck to furthest incident at that moment  
