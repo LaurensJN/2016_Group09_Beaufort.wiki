@@ -6,7 +6,7 @@ Activate the plugin.
 
 ##Step 2  
 Select your truck in the dropdown menu. Then hit _Start Calculating Route_.
- ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/which%20truck%20are%20you%20in.PNG)  
+ ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/1.PNG)  
 
 ##Step 3  
 The plugin will now take into account all the obstacles and all the importances listed in the [Introduction] (https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/introduction). The calculation will result in one selected route towards the most important blockage for your current location. In the screen you can see some more details about the obstruction and why it is chosen.  
