@@ -11,3 +11,7 @@ Change of colours of the obstructions, red means 'unsolved', orange 'busy' and g
 The greytone map in the background shows the symbols more clear  
 
 ![The greytone map in the background shows the symbols more clear](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/layout.PNG)
+
+Once a truck and an obstruction are selected, the plugin shows the shortest route towards the blockage. 
+
+![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/driveline.PNG)
