@@ -29,3 +29,6 @@ Once you have solved your incident you can either select a new incident, change 
 ##Step 7
 When you press _Get Full Report_, you get a report of all incidents, who solved them and timing information. In this way we log multiple events and compare different storm events with each other.   
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/table.PNG)
+
+
+If you have solved all the roadblocks, the SDSS will tell you so and there is nothing you can do anymore, except for looking at the report and quit. 
