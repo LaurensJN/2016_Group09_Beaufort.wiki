@@ -27,5 +27,5 @@ Once you have solved your incident you can either select a new incident, change 
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/get%20new%20incident.PNG)
 
 ##Step 7
-When you press _Get Full Report_, you get a report of all incidents and their time information. In this way we log multiple events and compare different storm events with each other.   
+When you press _Get Full Report_, you get a report of all incidents, who solved them and timing information. In this way we log multiple events and compare different storm events with each other.   
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/table.PNG)
