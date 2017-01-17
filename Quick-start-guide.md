@@ -10,7 +10,7 @@ Select your truck in the dropdown menu. Then hit _Start Calculating Route_.
 
 ##Step 3  
 The plugin will now take into account all the obstacles and all the importances listed in the [Introduction] (https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/introduction). The calculation will result in one selected route towards the most important blockage for your current location. In the screen you can see some more details about the obstruction and why it is chosen.  
-![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/start%20driving.PNG)  
+![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/importance.PNG)  
   
 ##Step 4  
 Press _Start Driving_ and use the selected route. 
@@ -24,6 +24,7 @@ In practice you will drive to the location of the blockage and you and your fire
 ##Step 6  
 Once you have solved your incident you can either select a new incident, change the truck you are driving, get a report of all the activities or quit and go home. 
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/solved%20current%20incident%201.PNG)  
+![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/get%20new%20incident.PNG)
 
 ##Step 7
 It is also possible to get a report of all incidents and their time information. In this way we can see and compare and log different storm events with each other.   
