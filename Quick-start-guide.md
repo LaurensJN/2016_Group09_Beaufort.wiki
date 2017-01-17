@@ -24,7 +24,7 @@ In practice you will drive to the location of the blockage and you and your fire
 ##Step 6  
 Once you have solved your incident you can either select a new incident, change the truck you are driving, get a report of all the activities or quit and go home. 
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/Firetruck%20solved.PNG)  
-![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/get%20new%20incident.PNG)
+![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/get%20new%20incident1.png)
 
 ##Step 7
 When you press _Get Full Report_, you get a report of all incidents, who solved them and timing information. In this way we log multiple events and compare different storm events with each other.   
