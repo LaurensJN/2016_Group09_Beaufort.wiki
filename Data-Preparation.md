@@ -12,9 +12,9 @@
     + Attribute: Importance (added values)  
 
 ####INPUT FROM DISPATCH (real time) (= OUTPUT FOR APP)  
-* Layer with incidents:
+* Layer with roadblocks:
     + Attribute: Location
-    + Attribute: Completely blocked/partly blocked
+    + Attribute: Completely blocked/partly blocked (+50/+0 Importance)
     + Attribute: Notes  
 
 ####GENERATED INPUT (real time) (= OUTPUT FOR APP)
