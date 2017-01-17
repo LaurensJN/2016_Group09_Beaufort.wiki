@@ -7,7 +7,7 @@ The colour of the obstruction will change based on an attribute: red means 'unso
 ![Change of colours of the obstructions, red means 'unsolved', orange 'busy' and green means 'solved'](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/layout%202.PNG)   
      
 
-The greytone map in the background shows the symbols more clear  
+The greytone map in the background makes the symbols stand out:  
 
 ![The greytone map in the background shows the symbols more clear](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/layout.PNG)
 
