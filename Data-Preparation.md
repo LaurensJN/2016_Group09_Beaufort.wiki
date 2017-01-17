@@ -10,7 +10,7 @@ The beaufort plugin uses different data sets as input for defining the importanc
   
 Besides layers that are fixed and set for each city, we have data that is provided by the dispatch. Citizens can make a call or write on social media to the dispatch to pass on a certain obstruction. Extra information will be added as an attribute. 
 
-####INPUT FROM DISPATCH (real time) (= OUTPUT FOR APP)  
+####Input from Dispatch (real time) (= OUTPUT FOR APP)  
 * Layer with roadblocks:
     + Attribute: Location
     + Attribute: Completely blocked/partly blocked (+50/+0 Importance)
@@ -19,7 +19,7 @@ Besides layers that are fixed and set for each city, we have data that is provid
 To define the importance of each obstruction we sum up all the values of all aspects taken into account. The various values are mentioned as numbers. ([Flowchart](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Use-Case-and-User-Requirements#flowchart))
 
 Once all that information is taken into acount to make the importance list (see _importance_), the real time location of each car is needed.
-####GENERATED INPUT (real time) (= OUTPUT FOR PLUGIN)
+####Generated input (real time) (= OUTPUT FOR PLUGIN)
 * Layer with cars
     + Attribute: Team in car
 
