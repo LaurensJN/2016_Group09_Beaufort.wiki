@@ -1,19 +1,19 @@
 In this chapter a step-by-step guide is provided about how to use the plugin.
 
 ## Step 1  
-Activate the plugin  
+Activate the plugin.  
 ![Icon ](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/SpatialDecision/icons/icon.png)  
 
 ##Step 2  
-Select your truck in the dropdown menu. Then hit _start calculating route_  
+Select your truck in the dropdown menu. Then hit _Start Calculating Route_.
  ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/which%20truck%20are%20you%20in.PNG)  
 
 ##Step 3  
-The plugin will now take into account all the obstacles and all the importances listed in [Introduction] (https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/introduction). The calculation will result in one selected route towards the most important blockage for your current location. In the screen you can see some more details about the obstruction.  
+The plugin will now take into account all the obstacles and all the importances listed in the [Introduction] (https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/introduction). The calculation will result in one selected route towards the most important blockage for your current location. In the screen you can see some more details about the obstruction and why it is chosen.  
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/start%20driving.PNG)  
   
 ##Step 4  
-Press _Start driving_ and use the selected route. 
+Press _Start Driving_ and use the selected route. 
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/start%20driving%201.PNG)  
 
 ##Step 5  
