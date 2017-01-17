@@ -22,7 +22,7 @@ In practice you will drive to the location of the blockage and you and your fire
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/solved%20current%20incident.PNG)   
 
 ##Step 6  
-Once you have solved your incident you can either select a new incident, change your truck or quit and go home. 
+Once you have solved your incident you can either select a new incident, change the truck you are driving, get a report of all the activities or quit and go home. 
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/solved%20current%20incident%201.PNG)  
 
 ##Step 7
