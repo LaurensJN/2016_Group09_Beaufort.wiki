@@ -17,7 +17,7 @@ Press _Start Driving_ and use the selected route.
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/driveline.PNG)  
 
 ##Step 5  
-In practice you will drive to the location of the blockage and you and your fire fighter team will solve the blockage. Click _Solved Current Incident_ if the blockage has been removed. If you do not manage to solve it on your own, press _Need More Help_ to make sure the incident gets listed on top in the priorities of the other teams. 
+In practice you will drive to the location of the blockage and you and your fire fighter team will solve the blockage. Click _Solved Current Incident_ if the blockage has been removed. If you do not manage to solve it on your own, press _Need More Help_ to make sure the incident gets listed on top in the priorities of the other teams. Note that in the current testing edition of this plugin, there will be no further response, due to the fact that there is no connection to multiple users yet. 
 
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/solved%20current%20incident%20123.PNG)   
 
