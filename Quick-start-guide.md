@@ -5,7 +5,7 @@ Activate the plugin.
 ![Icon ](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/SpatialDecision/icons/icon.png)  
 
 ##Step 2  
-Select your truck in the dropdown menu. Then hit _Start Calculating Route_.
+Select your truck in the dropdown menu. The truck you have selected will be larger and of a different colour than the other trucks in the screen. Then hit _Start Calculating Route_.
  ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/1.PNG)  
 
 ##Step 3  
