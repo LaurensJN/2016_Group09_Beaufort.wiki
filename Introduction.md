@@ -8,3 +8,7 @@ Beaufort is a QGIS plugin for the fire brigade of Rotterdam, which helps firefig
 It combines these aspects into one importance factor, based on which the route is chosen to lead the selected truck to the most important roadblock. 
 
 This plugin will reduce the time and communication needed to create a solid solution rescue operation!
+
+
+[Next Page: Quick start guide](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Quick-start-guide)   
+[back to home](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki)
