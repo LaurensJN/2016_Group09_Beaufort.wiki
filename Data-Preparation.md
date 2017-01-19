@@ -43,8 +43,8 @@ This layer is only a temporary layer: it is deleted before the end of the calcul
 
 The fixed layer information we have defined as the following: 
 **Importance road based on building:**  
-100 if road in a 200 meter buffer of an important building (Ambulance entrances, firestations, policebase)  
-0 if not.  
+* 100 if road in a 200 meter buffer of an important building (Ambulance entrances, firestations, policebase)  
+* 0 if not.  
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/import%20building.PNG)
 
 **Importance road based on road type&building:**  
