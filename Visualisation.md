@@ -15,4 +15,6 @@ Once a truck is selected and the obstruction with the most priority is calculate
 
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/driveline.PNG)
 
+[Next Page: Future improvements](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Future-improvements)  
+
 [back to home](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki)
