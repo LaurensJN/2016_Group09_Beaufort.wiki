@@ -20,7 +20,7 @@ Besides layers that are fixed and set for each city, we have data that is provid
 * Layer with roadblocks:
     + Attribute: Location
     + Attribute: Completely blocked/partly blocked (+50/+0 Importance)
-    + Attribute: Notes (is it a tree, street ligth, something else) 
+    + Attribute: Notes (is it a tree, street light, something else) 
 
 ## Importance
 To define the importance of each obstruction we sum up all the values of all aspects taken into account. The various values are mentioned as numbers. ([Flowchart](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Use-Case-and-User-Requirements#flowchart))
@@ -30,8 +30,16 @@ Once all that information is taken into acount to make the importance list , the
 * Layer with cars
     + Attribute: Team in car
 
-* Layer distances
-    + Attribute: All distances cars to incidents
+* Layer with car to all roadblocks
+    + Attribute: All distances of selected car to incidents
+This layer is only a temporary layer: it is deleted before the end of the calculation. 
+
+* Layer route car to roadblock
+    + Attribute: Total importance
+    + Attribute: Length importance
+    + Attribute: Road importance
+    + Attribute: Totally/Half blocked
+    + Attribute: Near important building (Bool)
 
 The fixed layer information we have defined as the following: 
 **Importance road based on building:**  
