@@ -14,3 +14,5 @@ The greytone map in the background makes the symbols stand out:
 Once a truck is selected and the obstruction with the most priority is calculated, the plugin shows the shortest route towards the blockage. 
 
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/driveline.PNG)
+
+[back to home](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki)
