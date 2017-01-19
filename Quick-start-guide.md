@@ -31,6 +31,7 @@ When you press _Get Full Report_, you get a report of all incidents, who solved 
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/table.PNG)
 
 
-If you have solved all the roadblocks, the SDSS will tell you so and there is nothing you can do anymore, except for looking at the report and quit. 
+If you have solved all the roadblocks, the SDSS will tell you so and there is nothing you can do anymore, except for looking at the report and quit.   
+
 [Next Page: Use Case and Flowchart](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Use-Case-and-User-Requirements#use-case)
 [back to home](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki)
