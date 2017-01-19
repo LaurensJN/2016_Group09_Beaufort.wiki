@@ -25,4 +25,5 @@ The following points are required of the SDSS:
 #Flowchart  
 ![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/Flowchart%202%20.png)
 
+[Next Page: Data Preparation](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Data-Preparation)  
 [back to home](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki)
