@@ -1,4 +1,9 @@
-The beaufort plugin uses different data sets as input for defining the importance of each obstruction. Within the city of Rotterdam we have some data layers that are fixed, being the layer of important buildings and the distinction of roads.
+The beaufort plugin uses different data sets as input for defining the importance of each obstruction. Within the city of Rotterdam we have some data layers that are fixed/static, being the layer of important buildings, the road network and the background map of Rotterdam. There is also dynamic data, including the layer with roadblocks and the layer with firetrucks. This is a summary of the data model:
+
+
+![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/UML_final.jpeg)
+
+
 ##Input
 
 ####Fixed layers
