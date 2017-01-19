@@ -15,10 +15,10 @@ Jean-Paul thinks that there are several points to be taken into account:
 # User Requirements
 The following points are required of the SDSS:
 * The system can prioritise different blockages, based on the location of the incident:  
-⋅⋅* What type of road is it blocking (main/medium/small)  
-⋅⋅* Is the road important for access to an important building (hospital/firestation/policestation)?  
-⋅⋅* Is it fully or partially blocking the road?  
-⋅⋅* What is the distance from the firefighter to the blockage?  
+    * What type of road is it blocking (main/medium/small)  
+    * Is the road important for access to an important building (hospital/firestation/policestation)?  
+    * Is it fully or partially blocking the road?  
+    * What is the distance from the firefighter to the blockage?  
 * The system takes as an input the reported blockages by civilians via the emergency centre. The dispatch uses the SDSS to mark the accidents and label them on specifications such as if the road is fully or partially blocked, and what kind of object blocks the road.  
 * The system shows the shortest route to the blockage which the firefighter has to tackle, taking into account the roads blocked by other incidents.
 * The system has an additional feature which gives the firefighters the possibility to call in for extra help if they don't have the right equipment or manpower to solve the incident.
