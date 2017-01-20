@@ -1,4 +1,4 @@
-If this plugin would be used in real life, there are multiple additions to improve the usability.
+If this plugin would be used in real life, there are multiple additions to improve the usability. These are a few suggestions:
 
 * Beaufort would work best with real time data. Firetrucks can be positioned with GPS, so their actual location could be tracked. Also the dispatch should have the possibility to add new roadblocks that are reported by citizens. 
 * The algorithm of importance could need some finetuning. We now used arbitrary importance values for the different parts, but this could be improved by someone who has more experience with road blockages. 
