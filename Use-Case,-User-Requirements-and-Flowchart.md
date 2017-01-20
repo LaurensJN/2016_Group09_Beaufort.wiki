@@ -32,3 +32,5 @@ We explicitly chose not to give the firefighters the option where to go to, but 
 
 [Next Page: Data Preparation](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki/Data-Preparation)  
 [back to home](https://github.com/LaurensJN/2016_Group09_Beaufort/wiki)
+# activity diagram
+![](https://github.com/LaurensJN/2016_Group09_Beaufort/blob/master/Images/Activity%20diagram.png)
